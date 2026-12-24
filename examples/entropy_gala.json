@@ -1,0 +1,35 @@
+{
+  "title": "忙碌不等于向前走：给生活留一点负熵",
+  "duration": 53.6,
+  "brand": "冷檬",
+  "transition": "flare",
+  "captions": [
+    [0.0, "为什么越忙越乱？房间只是其中一个答案。", "Why does chaos build up the busier we get?", "越忙越乱"],
+    [3.0, "只要放着不管，整齐就会慢慢散掉。", "Left alone, order always slips away.", "放着不管"],
+    [6.2, "这不怪你懒，这是默认方向。", "It's not laziness. It's the default direction.", "默认方向"],
+    [9.4, "熵增说的是：没有外力，混乱只会变多。", "Entropy rises without outside input.", "混乱只会变多"],
+    [13.0, "就像两个很熟的人，不联系也会慢慢变远。", "Even close people drift apart without contact.", "不联系"],
+    [17.0, "那一团乱麻里，还能不能重新长出秩序？", "Can order grow back out of a tangle?", "重新长出秩序"],
+    [21.2, "能。因为生命本身就是一台负熵机器。", "Yes. Life itself runs on negative entropy.", true],
+    [25.2, "但负熵不是喊出来的，是从外面接进来的。", "Negentropy isn't a slogan; it flows in from outside.", "从外面接进来"],
+    [29.0, "一顿热饭、一次早睡、一个愿意听你说话的人。", "A warm meal, real sleep, someone who listens.", "一顿热饭"],
+    [33.4, "把这些小事接进来，混乱就有了归处。", "Bring small warmth in, and chaos finds a place.", "归处"],
+    [37.4, "就像星河里的旋臂，把散落的光聚成旋涡。", "Like spiral arms gathering scattered starlight.", "聚成旋涡"],
+    [41.8, "今晚想先给自己接哪一种能量？", "Which small source of energy do you want tonight?", "哪一种能量"],
+    [45.4, "不用很多，先做一点点就好。", "Not a lot. Just a little, to begin with.", "一点点就好"],
+    [49.0, "秩序不在远方，在你今晚做的那件小事里。", "Order is in the small thing you do tonight.", true]
+  ],
+  "scenes": [
+    { "at": 0.0, "kind": "room_decay", "label": "没人收拾的房间，会自己变整齐吗？" },
+    { "at": 6.2, "kind": "entropy_lattice", "transition": "flare" },
+    { "at": 13.0, "kind": "drift_apart", "transition": "fade", "label": "不投入能量，距离就会变大" },
+    { "at": 21.2, "kind": "negentropy", "transition": "flare", "label": "外部能量注入 · 混沌重排成同心圆" },
+    { "at": 29.0, "kind": "chat", "transition": "flare", "title": "家里  ( 2 )", "messages": [
+      { "sender": 0, "text": "今天累不累？给你留了热汤。" },
+      { "sender": "me", "text": "刚进门，闻到味道就松下来了。" },
+      { "sender": 0, "text": "那就先吃饭，别的明天再说。" }
+    ] },
+    { "at": 37.4, "kind": "galaxy", "transition": "flare", "label": "把散落的自己，重新聚成旋臂" },
+    { "at": 45.4, "kind": "text_morph", "transition": "fade", "params": { "text": "负熵", "caption": "主动做一点点，秩序就回来一点点" } }
+  ]
+}
