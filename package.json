@@ -1,0 +1,17 @@
+{
+  "name": "lengmeng-knowledge-gala",
+  "version": "3.1.0",
+  "private": true,
+  "description": "冷檬知识大赏 V3.1 共鸣叙事代码动画渲染器 + 选题雷达（新选题推荐/近期热点嫁接）",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100"
+  },
+  "scripts": {
+    "preflight": "node scripts/preflight.cjs",
+    "render": "node scripts/render.cjs",
+    "topics": "node scripts/topics.cjs"
+  }
+}
