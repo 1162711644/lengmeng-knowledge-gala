@@ -1,0 +1,9 @@
+node_modules/
+output/
+*.log
+*.mp4
+*.png
+!assets/**/*.png
+topics-used.json
+.DS_Store
+Thumbs.db
