@@ -58,7 +58,7 @@ const n = Math.round(duration * fps);
 function check() {
   if (film.check) film.check();
   checkFilm({ ...film, title: film.title || '未命名', duration, captions, scenes: film.scenes || [{ at: 0, kind: 'skyline' }] });
-  if (!kit.GlobalFonts.has(kit.CN) && !kit.GlobalFonts.has(kit.CNB)) throw new Error('中文字体未注册成功，请用 --font 指定宋体 TTF/OTF 文件。');
+  if (!kit.GlobalFonts.has(kit.CN) || !kit.GlobalFonts.has(kit.CNB)) throw new Error('中文字体未注册成功，请用 --font 指定宋体 TTF/OTF 文件。');
 }
 
 function subtitle(t) {
